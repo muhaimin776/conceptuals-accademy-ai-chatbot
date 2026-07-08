@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | Conceptuals Academy</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="images/logo.png" alt="Conceptuals Academy Logo">
+
+<h2>Conceptuals Academy</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="courses.html">Courses</a></li>
+
+<li><a href="register.html">Register</a></li>
+
+<li><a href="chatbot.html">AI Assistant</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero" style="min-height:40vh;">
+
+<div class="hero-content">
+
+<h1>Student Registration</h1>
+
+<p>Complete the form below to register for your desired course.</p>
+
+</div>
+
+</section>
+
+<section style="padding:60px 10%;">
+
+<form id="registrationForm" style="max-width:700px;margin:auto;background:#1e293b;padding:35px;border-radius:20px;">
+
+<label>Full Name</label>
+<input type="text" id="name" required>
+
+<label>Father's Name</label>
+<input type="text" id="father" required>
+
+<label>Email Address</label>
+<input type="email" id="email" required>
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required>
+
+<label>City</label>
+<input type="text" id="city" required>
+
+<label>Select Course</label>
+
+<select id="course" required>
+
+<option>O Level Mathematics</option>
+<option>O Level Computer Science</option>
+<option>O Level Physics</option>
+<option>O Level Chemistry</option>
+
+<option>AS & A Level Mathematics</option>
+<option>AS & A Level Computer Science</option>
+<option>AS & A Level Physics</option>
+<option>AS & A Level Chemistry</option>
+
+</select>
+
+<label>Previous Qualification</label>
+<input type="text" id="qualification">
+
+<br><br>
+
+<button class="btn primary" type="submit">
+
+Submit Registration
+
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Conceptuals Academy. All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/register.js"></script>
+
+</body>
+
+</html>
